@@ -20,3 +20,7 @@ day%: recompile
 day%_test: recompile
 	$(eval DAY_NAME=$(subst _test,,$@))
 	@$(call build_day,${DAY_NAME},test.txt)
+
+day%_test2: recompile
+	$(eval DAY_NAME=$(subst _test2,,$@))
+	@$(call build_day,${DAY_NAME},test2.txt)
